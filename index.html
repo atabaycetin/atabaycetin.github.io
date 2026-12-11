@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Taha Atabay Cetin is a Machine Learning Engineer working across mechanistic interpretability, computer vision, federated learning, and time-series modelling.">
-    <meta name="theme-color" content="#f4f4ef">
+    <meta name="description" content="Taha Atabay Cetin is a Machine Learning Engineer and MSc candidate at Politecnico di Torino, working across computer vision, federated learning, time-series modelling, and interpretability.">
+    <meta name="theme-color" content="#ffffff">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Taha Atabay Cetin — Machine Learning Engineer">
-    <meta property="og:description" content="Researching and building more capable, understandable machine learning systems.">
+    <meta property="og:description" content="Machine Learning Engineer working across computer vision, federated learning, time-series modelling, and interpretability.">
     <meta property="og:url" content="https://atabaycetin.github.io/">
     <meta property="og:image" content="https://atabaycetin.github.io/og.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Taha Atabay Cetin — Machine Learning Engineer">
-    <meta name="twitter:description" content="Researching and building more capable, understandable machine learning systems.">
+    <meta name="twitter:description" content="Machine Learning Engineer working across computer vision, federated learning, time-series modelling, and interpretability.">
     <meta name="twitter:image" content="https://atabaycetin.github.io/og.png">
     <title>Taha Atabay Cetin — Machine Learning Engineer</title>
     <link rel="stylesheet" href="style.css">
@@ -22,197 +22,170 @@
     <a class="skip-link" href="#main-content">Skip to content</a>
 
     <header class="site-header">
-        <nav class="nav-shell" aria-label="Primary navigation">
-            <a class="wordmark" href="#top" aria-label="Taha Atabay Cetin, home">
-                <span class="wordmark-mark" aria-hidden="true">TAC</span>
-                <span class="wordmark-name">Taha Atabay Cetin</span>
-            </a>
-
-            <div class="nav-links">
-                <a href="#about">About</a>
-                <a href="#contact">Contact</a>
-                <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme">
-                    <span class="theme-icon" aria-hidden="true">◐</span>
-                    <span class="theme-label">Theme</span>
-                </button>
-            </div>
+        <a class="name-mark" href="#top">Taha Atabay Cetin</a>
+        <nav class="site-nav" aria-label="Primary navigation">
+            <a href="#work">Work</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
         </nav>
     </header>
 
     <main id="main-content">
-        <section class="hero" id="top" aria-labelledby="hero-title">
-            <div class="hero-copy">
-                <p class="eyebrow"><span></span> Machine Learning Engineer · MSc Candidate</p>
-                <h1 id="hero-title">Making complex systems <em>understandable.</em></h1>
-                <p class="hero-intro">
-                    I research and build machine learning systems, with a focus on the mechanisms
-                    behind how they learn, reason, and make decisions.
+        <section class="intro" id="top" aria-labelledby="intro-title">
+            <div>
+                <h1 id="intro-title">Taha Atabay Cetin</h1>
+                <p class="intro-role">Machine Learning Engineer · MSc Data Science and Engineering, Politecnico di Torino</p>
+                <p class="intro-text">
+                    I build and study machine learning systems — from vision models and
+                    federated training to time-series forecasting and language models.
+                    I enjoy work that pairs careful engineering with a clear understanding
+                    of why a model behaves the way it does.
                 </p>
-                <div class="hero-actions">
-                    <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
-                    <a class="button button-secondary" href="https://drive.google.com/file/d/1ii8q56brcKyo4VU4qRFrhPAHQ-PRCNk1/view?usp=drive_link">View résumé <span aria-hidden="true">↗</span></a>
+                <div class="intro-links">
+                    <a class="link" href="https://drive.google.com/file/d/1ii8q56brcKyo4VU4qRFrhPAHQ-PRCNk1/view?usp=drive_link">Résumé</a>
+                    <a class="link" href="https://github.com/atabaycetin">GitHub</a>
+                    <a class="link" href="https://www.linkedin.com/in/taha-atabay-cetin/">LinkedIn</a>
                 </div>
-                <dl class="hero-facts" aria-label="Current profile">
-                    <div>
-                        <dt>Based at</dt>
-                        <dd>Politecnico di Torino</dd>
-                    </div>
-                    <div>
-                        <dt>Currently</dt>
-                        <dd>Master’s thesis at Intesa Sanpaolo</dd>
-                    </div>
-                </dl>
             </div>
-
-            <div class="portrait-wrap" aria-label="Portrait of Taha Atabay Cetin">
-                <div class="portrait-frame">
-                    <img src="profile-picture.png" alt="Taha Atabay Cetin in front of a mountain landscape" width="1080" height="1080">
-                </div>
-                <div class="portrait-note">
-                    <span class="status-dot" aria-hidden="true"></span>
-                    <span>Turin, Italy</span>
-                </div>
-                <span class="portrait-index" aria-hidden="true">01 / 03</span>
-            </div>
+            <figure class="portrait">
+                <img src="profile-picture.jpg" alt="Portrait of Taha Atabay Cetin" width="1137" height="1422">
+            </figure>
         </section>
 
-        <section class="projects-section" id="welcome" aria-labelledby="projects-title">
-            <div class="section-heading" id="projects">
-                <div>
-                    <p class="section-index">01 — Work</p>
-                    <h2 id="projects-title">Areas I explore</h2>
-                </div>
-                <p>A collection of projects across intelligent systems, scientific computing, and software engineering.</p>
+        <section id="work" aria-label="Work">
+            <div class="subsection">
+                <h2 class="section-label">Research</h2>
+                <ul class="projects">
+                <li class="project">
+                    <h3 class="project-title"><a href="https://github.com/atabaycetin/xai-project">Concept discovery in Vision Transformers</a></h3>
+                    <div>
+                        <p class="project-desc">Sparse autoencoders trained on CLIP ViT-B/16 patch activations. Tested whether groups of latents causally support class predictions, and found the SAE alone recovers up to 32% of FGSM-attacked images.</p>
+                        <p class="project-tags">Interpretability · Computer vision · PyTorch</p>
+                    </div>
+                    <p class="project-links"><a href="https://github.com/atabaycetin/xai-project">Code <span aria-hidden="true">↗</span></a><a href="https://github.com/atabaycetin/Mechanistic-Interpretability-of-ViT">Team repo <span aria-hidden="true">↗</span></a></p>
+                </li>
+                <li class="project">
+                    <h3 class="project-title"><a href="https://github.com/atabaycetin/tiser_temporal_reasoning_extension">Temporal reasoning in language models</a></h3>
+                    <div>
+                        <p class="project-desc">Reproduced TISER (ACL 2025) on a 7B model, then studied context–memory conflicts, domain adaptation to tennis questions, and forgetting after adaptation.</p>
+                        <p class="project-tags">Language models · LoRA fine-tuning · vLLM</p>
+                    </div>
+                    <p class="project-links"><a href="https://github.com/atabaycetin/tiser_temporal_reasoning_extension">Code <span aria-hidden="true">↗</span></a></p>
+                </li>
+                <li class="project">
+                    <h3 class="project-title"><a href="https://github.com/atabaycetin/federated-talos-vit">Federated sparse fine-tuning of Vision Transformers</a></h3>
+                    <div>
+                        <p class="project-desc">Centralised and federated fine-tuning of DINO ViT-S/16 on CIFAR-100, comparing LoRA with TaLoS sparse, Fisher-score masks.</p>
+                        <p class="project-tags">Federated learning · Efficient fine-tuning</p>
+                    </div>
+                    <p class="project-links"><a href="https://github.com/atabaycetin/federated-talos-vit">Code <span aria-hidden="true">↗</span></a></p>
+                </li>
+                <li class="project">
+                    <h3 class="project-title"><a href="https://github.com/atabaycetin/federated-talos-vit#production-layer">Serving TaLoS in production</a></h3>
+                    <div>
+                        <p class="project-desc">MLflow-tracked training, ONNX INT8 export, and a FastAPI service with Prometheus drift monitoring, deployed with Docker and CI/CD to Azure Container Apps and AWS Lambda.</p>
+                        <p class="project-tags">MLOps · FastAPI · Docker · Azure · AWS</p>
+                    </div>
+                    <p class="project-links"><a href="https://github.com/atabaycetin/federated-talos-vit#production-layer">Code <span aria-hidden="true">↗</span></a></p>
+                </li>
+                <li class="project">
+                    <h3 class="project-title"><a href="https://github.com/atabaycetin/svst_pest_infestation_detection">Pest detection from satellite time series</a></h3>
+                    <div>
+                        <p class="project-desc">Sentinel-2 vegetation indices (NDVI, EVI, CIG) fed to a TimeSformer and a ViT baseline to flag possible infestation. Built for the SVST hackathon.</p>
+                        <p class="project-tags">Remote sensing · Time series · Hugging Face</p>
+                    </div>
+                    <p class="project-links"><a href="https://github.com/atabaycetin/svst_pest_infestation_detection">Code <span aria-hidden="true">↗</span></a></p>
+                </li>
+                </ul>
             </div>
-
-            <div class="projects">
-                <a class="project-card featured" href="https://github.com/atabaycetin?tab=repositories&amp;q=topic:machine-learning">
-                    <span class="project-number">01</span>
-                    <div>
-                        <p class="project-meta">Python · PyTorch · Hugging Face</p>
-                        <h3>Machine Learning</h3>
-                        <p>Experiments and implementations across modern machine learning research.</p>
-                    </div>
-                    <span class="project-arrow" aria-hidden="true">↗</span>
-                </a>
-
-                <a class="project-card" href="https://github.com/atabaycetin/c-projects">
-                    <span class="project-number">02</span>
-                    <div>
-                        <p class="project-meta">Systems · Foundations</p>
-                        <h3>C Programming</h3>
-                        <p>Low-level programs built to understand memory, algorithms, and system fundamentals.</p>
-                    </div>
-                    <span class="project-arrow" aria-hidden="true">↗</span>
-                </a>
-
-                <a class="project-card" href="https://github.com/search?q=owner%3Aatabaycetin+java-project&amp;type=repositories">
-                    <span class="project-number">03</span>
-                    <div>
-                        <p class="project-meta">Java · Software Design</p>
-                        <h3>Object-Oriented Programming</h3>
-                        <p>Structured applications exploring reusable, maintainable software architecture.</p>
-                    </div>
-                    <span class="project-arrow" aria-hidden="true">↗</span>
-                </a>
-
-                <a class="project-card" href="https://github.com/atabaycetin/bash-projects">
-                    <span class="project-number">04</span>
-                    <div>
-                        <p class="project-meta">Bash · Automation</p>
-                        <h3>Scripting</h3>
-                        <p>Practical command-line tools and automated workflows for everyday tasks.</p>
-                    </div>
-                    <span class="project-arrow" aria-hidden="true">↗</span>
-                </a>
-
-                <a class="project-card" href="https://github.com/atabaycetin?tab=repositories&amp;q=topic%3Amatlab">
-                    <span class="project-number">05</span>
-                    <div>
-                        <p class="project-meta">MATLAB · Simulation</p>
-                        <h3>Control Systems</h3>
-                        <p>Models and simulations for analysing dynamic systems and feedback control.</p>
-                    </div>
-                    <span class="project-arrow" aria-hidden="true">↗</span>
-                </a>
-
-                <a class="project-card" href="https://github.com/search?q=owner%3Aatabaycetin+python-project&amp;type=repositories">
-                    <span class="project-number">06</span>
-                    <div>
-                        <p class="project-meta">Python · Exploration</p>
-                        <h3>Various Projects</h3>
-                        <p>A wider set of Python projects, prototypes, and problem-solving exercises.</p>
-                    </div>
-                    <span class="project-arrow" aria-hidden="true">↗</span>
-                </a>
-            </div>
-        </section>
-
-        <section class="about-section" id="about" aria-labelledby="about-title">
-            <div class="section-heading about-heading">
-                <div>
-                    <p class="section-index">02 — About</p>
-                    <h2 id="about-title">Research with a practical edge.</h2>
-                </div>
-            </div>
-
-            <div class="about-grid">
-                <p class="about-lead">I’m interested in the point where strong engineering meets a deeper understanding of intelligent systems.</p>
-                <div class="about-copy">
-                    <p>
-                        Machine Learning Engineer and MSc candidate in Data Science and Engineering
-                        at Politecnico di Torino, graduating in March 2027.
-                    </p>
-                    <p>
-                        My experience spans mechanistic interpretability, Vision Transformers,
-                        federated learning, and time-series modelling using PyTorch and Hugging Face.
-                        I’m currently conducting an industry Master’s thesis at Intesa Sanpaolo on
-                        Mechanistic Interpretability in language models.
-                    </p>
-                </div>
-                <ul class="focus-list" aria-label="Areas of focus">
-                    <li><span>01</span> Explainable AI</li>
-                    <li><span>02</span> Mechanistic Interpretability</li>
-                    <li><span>03</span> Computer Vision</li>
-                    <li><span>04</span> Time-Series Modelling</li>
+            <div class="subsection">
+                <h2 class="section-label">Foundations</h2>
+                <ul class="compact">
+                <li>
+                    <h3>Numerical linear algebra</h3>
+                    <p class="project-desc">PageRank by power iteration on a 6,012-page web graph, and PCA with k-means clustering.</p>
+                    <p class="project-links"><a href="https://github.com/atabaycetin/large-scale-computational-linear-algebra-pagerank">PageRank <span aria-hidden="true">↗</span></a><a href="https://github.com/atabaycetin/large-scale-computational-linear-algebra-PCA">PCA <span aria-hidden="true">↗</span></a></p>
+                </li>
+                <li>
+                    <h3>Large-scale optimisation</h3>
+                    <p class="project-desc">Modified and truncated Newton methods with finite-difference Hessian–vector products.</p>
+                    <p class="project-links"><a href="https://github.com/atabaycetin/large-scale-newton-methods">Code <span aria-hidden="true">↗</span></a></p>
+                </li>
+                <li>
+                    <h3>Control systems</h3>
+                    <p class="project-desc">Cascade controller designs, simulated in Simulink.</p>
+                    <p class="project-links"><a href="https://github.com/atabaycetin/automatic-control-designs">Code <span aria-hidden="true">↗</span></a></p>
+                </li>
+                <li>
+                    <h3>Systems programming in C</h3>
+                    <p class="project-desc">Data structures, graph algorithms, and concurrency with threads and semaphores.</p>
+                    <p class="project-links"><a href="https://github.com/atabaycetin/c-projects">Code <span aria-hidden="true">↗</span></a></p>
+                </li>
+                <li>
+                    <h3>Object-oriented programming</h3>
+                    <p class="project-desc">Three Java applications built against test suites: diet planning, an emergency room, and a ski area.</p>
+                    <p class="project-links"><a href="https://github.com/search?q=owner%3Aatabaycetin+java-project&amp;type=repositories">Code <span aria-hidden="true">↗</span></a></p>
+                </li>
+                <li>
+                    <h3>Scripting and databases</h3>
+                    <p class="project-desc">Command-line tools and PostgreSQL-backed scripts.</p>
+                    <p class="project-links"><a href="https://github.com/atabaycetin/bash-projects">Code <span aria-hidden="true">↗</span></a></p>
+                </li>
+                <li>
+                    <h3>Data analysis with Python</h3>
+                    <p class="project-desc">Five pandas and Matplotlib projects for the freeCodeCamp certification.</p>
+                    <p class="project-links"><a href="https://www.freecodecamp.org/certification/Taha_Atabay_Cetin/data-analysis-with-python-v7">Certificate <span aria-hidden="true">↗</span></a><a href="https://github.com/search?q=owner%3Aatabaycetin+python-project&amp;type=repositories">Code <span aria-hidden="true">↗</span></a></p>
+                </li>
                 </ul>
             </div>
         </section>
 
-        <section class="connect-section" id="social" aria-labelledby="connect-title">
-            <div>
-                <p class="section-index">03 — Connect</p>
-                <h2 id="connect-title">Find me elsewhere.</h2>
-            </div>
-            <div class="social-links">
-                <a href="https://www.instagram.com/atabay.cetin/">
-                    <span>Instagram</span><span aria-hidden="true">↗</span>
-                </a>
-                <a href="https://www.linkedin.com/in/taha-atabay-cetin/">
-                    <span>LinkedIn</span><span aria-hidden="true">↗</span>
-                </a>
+        <section id="about" aria-labelledby="about-title">
+            <h2 class="section-label" id="about-title">About</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        I'm a Machine Learning Engineer and MSc candidate in Data Science and
+                        Engineering at Politecnico di Torino, graduating in March 2027.
+                    </p>
+                    <p>
+                        My experience spans Vision Transformers, federated learning,
+                        time-series modelling, and mechanistic interpretability, mostly with
+                        PyTorch and Hugging Face. I'm currently writing an industry Master's
+                        thesis at Intesa Sanpaolo on language models.
+                    </p>
+                    <p>
+                        Alongside machine learning, I've built projects in C, Java, Bash, and
+                        MATLAB — from low-level systems programming to control-system
+                        simulations.
+                    </p>
+                </div>
+                <div class="interests">
+                    <h3>Interests</h3>
+                    <ul>
+                        <li>Computer vision</li>
+                        <li>Federated learning</li>
+                        <li>Time-series modelling</li>
+                        <li>Language models</li>
+                        <li>Interpretability</li>
+                    </ul>
+                </div>
             </div>
         </section>
 
-        <section class="contact-section" id="contact" aria-labelledby="contact-title">
-            <p class="contact-kicker">Have a project, research idea, or opportunity in mind?</p>
-            <h2 id="contact-title">Let’s start a conversation.</h2>
-            <a class="button contact-button" href="https://docs.google.com/forms/d/e/1FAIpQLSeydyzRXM61dHS91WVSA-_16x8ELjwwY7BpaJCcZqOVtvIFfA/viewform?embedded=true">
-                Open contact form <span aria-hidden="true">↗</span>
-            </a>
-            <p class="privacy-note">The form opens only when you choose it. This site stores no cookies or browsing preferences.</p>
+        <section class="contact" id="contact" aria-labelledby="contact-title">
+            <p class="section-label">Contact</p>
+            <h2 id="contact-title">Open to research collaborations, projects, and new opportunities.</h2>
+            <div class="contact-links">
+                <a class="link" href="https://docs.google.com/forms/d/e/1FAIpQLSeydyzRXM61dHS91WVSA-_16x8ELjwwY7BpaJCcZqOVtvIFfA/viewform?embedded=true">Get in touch</a>
+                <a class="link" href="https://www.linkedin.com/in/taha-atabay-cetin/">LinkedIn</a>
+                <a class="link" href="https://www.instagram.com/atabay.cetin/">Instagram</a>
+            </div>
         </section>
     </main>
 
     <footer>
-        <div class="footer-shell">
-            <p>© <span id="current-year">2026</span> Taha Atabay Cetin</p>
-            <p class="footer-note">Designed with clarity in mind.</p>
-            <div class="footer-links">
-                <a href="https://www.linkedin.com/in/taha-atabay-cetin/">LinkedIn</a>
-                <a href="https://www.instagram.com/atabay.cetin/">Instagram</a>
-            </div>
-        </div>
+        <p>© <span id="current-year">2026</span> Taha Atabay Cetin · Turin, Italy</p>
     </footer>
 </body>
 </html>
